@@ -2,6 +2,9 @@
 
 An interactive, dynamic sales and profitability dashboard built in **Microsoft Excel**. This project transforms raw European sales data into actionable business insights, allowing stakeholders to monitor financial health, revenue trends, and regional performance in real time.
 
+## Dashboard Preview
+![Executive Summary & Profitability Dashboard](da.png)
+
 ---
 
 ## Project Overview
